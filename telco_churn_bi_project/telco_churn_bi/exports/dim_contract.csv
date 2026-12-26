@@ -1,0 +1,25 @@
+contract_key,contract_type,payment_method,paperless_billing
+1,Month-to-month,Electronic check,Yes
+2,One year,Mailed check,No
+3,Month-to-month,Mailed check,Yes
+4,One year,Bank transfer (automatic),No
+5,Month-to-month,Credit card (automatic),Yes
+6,Month-to-month,Mailed check,No
+7,Two year,Credit card (automatic),No
+8,One year,Credit card (automatic),No
+9,Month-to-month,Bank transfer (automatic),Yes
+10,Two year,Bank transfer (automatic),No
+11,Month-to-month,Credit card (automatic),No
+12,Two year,Credit card (automatic),Yes
+13,Month-to-month,Electronic check,No
+14,Month-to-month,Bank transfer (automatic),No
+15,One year,Credit card (automatic),Yes
+16,One year,Electronic check,Yes
+17,Two year,Mailed check,No
+18,Two year,Bank transfer (automatic),Yes
+19,One year,Electronic check,No
+20,One year,Bank transfer (automatic),Yes
+21,Two year,Mailed check,Yes
+22,Two year,Electronic check,Yes
+23,Two year,Electronic check,No
+24,One year,Mailed check,Yes

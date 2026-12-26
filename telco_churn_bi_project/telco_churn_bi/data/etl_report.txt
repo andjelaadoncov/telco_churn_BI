@@ -1,0 +1,16 @@
+ETL Report — Telco Customer Churn
+==================================================
+
+Izvor: data/WA_Fn-UseC_-Telco-Customer-Churn.csv
+Učitano redova (sirovo): 7043
+Finalno redova (posle čišćenja): 7032
+Izbačeno redova ukupno: 11
+
+Provere kvaliteta podataka:
+  Dupli redovi uklonjeni: 0
+  Dupli customerID pronađeni: 0
+  Inf vrednosti pronađene: 0
+
+Churn rate: 26.6%
+Broj kolona u finalnom skupu: 25
+Kolone: customerID, gender, SeniorCitizen, Partner, Dependents, tenure, PhoneService, MultipleLines, InternetService, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies, Contract, PaperlessBilling, PaymentMethod, MonthlyCharges, TotalCharges, Churn, SignupDate, SignupYear, SignupMonth, AvgMonthlySpend

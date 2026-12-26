@@ -1,0 +1,18 @@
+services_key,internet_service,online_security,tech_support,streaming_tv
+1,DSL,No,No,No
+2,DSL,Yes,No,No
+3,DSL,Yes,Yes,No
+4,Fiber optic,No,No,No
+5,Fiber optic,No,No,Yes
+6,Fiber optic,No,Yes,Yes
+7,No,No internet service,No internet service,No internet service
+8,Fiber optic,Yes,Yes,Yes
+9,Fiber optic,Yes,No,Yes
+10,DSL,No,Yes,No
+11,DSL,Yes,Yes,Yes
+12,DSL,No,No,Yes
+13,Fiber optic,Yes,Yes,No
+14,DSL,Yes,No,Yes
+15,DSL,No,Yes,Yes
+16,Fiber optic,Yes,No,No
+17,Fiber optic,No,Yes,No

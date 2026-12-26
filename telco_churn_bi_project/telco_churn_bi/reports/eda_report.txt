@@ -1,0 +1,21 @@
+EDA Report — Telco Customer Churn (SIROVI podaci, pre čišćenja)
+=================================================================
+
+Broj redova: 7043
+Broj kolona: 21
+
+KLJUČNI NALAZI:
+  - TotalCharges ima 11 ne-numeričkih vrednosti
+    -> opravdava pd.to_numeric(errors='coerce') + dropna() u 01_etl.py
+  - Churn = 'Yes' kod 26.5% korisnika (umereno neuravnoteženo)
+    -> opravdava class_weight='balanced' u 03_ml_risk_scoring.py
+  - Month-to-month ugovori imaju vidno veći churn rate od jednogodišnjih/dvogodišnjih
+    -> opravdava zašto je contract_type među najvažnijim feature-ima u modelu
+
+Vizuali:
+  eda_missing_values.png        - problematične vrednosti po koloni
+  eda_churn_balance.png         - balans klasa (Churn Yes/No)
+  eda_numeric_distributions.png - distribucije tenure/MonthlyCharges/TotalCharges
+  eda_correlation_heatmap.png   - korelacije numeričkih promenljivih
+  eda_churn_by_category.png     - churn rate po ugovoru/internetu/načinu plaćanja
+  eda_numeric_by_churn.png      - tenure i MonthlyCharges po churn statusu
